@@ -1,5 +1,9 @@
 # hypnoapp
 
+> **Retired.** This web app is no longer developed or hosted; Discord replaced
+> it. The code and history stay here for reference. See
+> [Before restarting](#before-restarting).
+
 A hypnotic mantra session you sit in front of for twenty minutes.
 
 Three lanes of text — a dominant center and two dimmer, offset sides — render a
@@ -67,6 +71,27 @@ byte-identical pool, so corpus growth is reviewable as a diff.
 - `docs/v1/CORPUS_SPEC.md` — the record contract and the conjugation gate
 - `docs/v1/DECISIONS.md` — owner overrides
 - `docs/v1/DEPLOYMENT.md` — base path, router mode, SPA fallback
+
+## Before restarting
+
+First name a need the Discord workflows don't already meet. Then recheck these
+against the code; they were open when the app was retired:
+
+- **Licensing** ([#68](https://github.com/EcstasyEngineer/hypnoapp/issues/68)):
+  third-party scripts under GPL, CC-BY-SA or no license were removed from the
+  tree but remain in git history.
+- **Person drift** ([#69](https://github.com/EcstasyEngineer/hypnoapp/issues/69)):
+  the side-lane acceptance thresholds can't be met at the default settings.
+- **Reference plan** ([#70](https://github.com/EcstasyEngineer/hypnoapp/issues/70)):
+  `fixtures/plan.reference.json` repeats mantras that the anti-repeat rule forbids.
+- **Deployment** ([#71](https://github.com/EcstasyEngineer/hypnoapp/issues/71)):
+  never confirmed at a real URL, including a hard refresh.
+- **Design** ([#60](https://github.com/EcstasyEngineer/hypnoapp/issues/60),
+  [#62](https://github.com/EcstasyEngineer/hypnoapp/issues/62),
+  [#67](https://github.com/EcstasyEngineer/hypnoapp/issues/67)): relationship
+  style, pattern sequencing and the 1.0 redesign.
+
+Dependencies are also as they were at retirement.
 
 ## License
 
